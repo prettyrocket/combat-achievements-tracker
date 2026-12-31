@@ -4714,7 +4714,7 @@
     "description": "Defeat Zebak using only melee attacks and without dying yourself.",
     "tier": "MASTER",
     "points": 5,
-    "type": "MECHANICAL",
+    "type": "RESTRICTION",
     "leagueRegion": "Desert",
     "completionPct": 11.1
   },
